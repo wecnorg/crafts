@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://crafts.wecn.org/sitemap.xml
+Sitemap: https://crafts.wecn.org/sitemap-en.xml
